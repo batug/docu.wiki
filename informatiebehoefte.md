@@ -1,4 +1,4 @@
-![](https://imgur.com/cegruW5)
-![](https://imgur.com/zLnecVX)
-![](https://imgur.com/gsaraiW)
-![](https://imgur.com/pPUIVb7)
+![](https://imgur.com/cegruW5.png)
+![](https://imgur.com/zLnecVX.png)
+![](https://imgur.com/gsaraiW.png)
+![](https://imgur.com/pPUIVb7.png)
